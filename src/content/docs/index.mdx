@@ -1,0 +1,76 @@
+---
+title: Society of Mind Visual
+description: A visual learning companion for Marvin Minsky's "Society of Mind"
+template: splash
+hero:
+  tagline: Visual diagrams and concept maps to illuminate the ideas in Marvin Minsky's groundbreaking book
+  image:
+    file: ../../assets/houston.webp
+  actions:
+    - text: Start with Chapter 1
+      link: /chapters/01-prologue/overview/
+      icon: right-arrow
+      variant: primary
+    - text: Explore Concepts
+      link: /concepts/agents/
+      variant: minimal
+---
+
+import { Card, CardGrid } from '@astrojs/starlight/components';
+
+## How to Use This Companion
+
+<CardGrid stagger>
+  <Card title="By Chapter" icon="open-book">
+    Follow the book's structure. Each chapter has visual diagrams that explain the key ideas.
+  </Card>
+  <Card title="By Concept" icon="puzzle">
+    Jump directly to concepts like Agents, K-lines, or Frames and see how they connect across chapters.
+  </Card>
+  <Card title="Guided Paths" icon="rocket">
+    Follow curated learning sequences that build understanding step-by-step.
+  </Card>
+  <Card title="Progressive Reveal" icon="star">
+    Diagrams start simple and become more detailed as concepts build on each other.
+  </Card>
+</CardGrid>
+
+## The Big Idea
+
+Marvin Minsky proposes that **minds are built from many small agents** — simple processes that individually do almost nothing intelligent. But when these agents work together, forming **agencies** and **societies**, intelligence emerges.
+
+```mermaid
+flowchart LR
+    subgraph Simple[Simple Parts]
+        A1[Agent]
+        A2[Agent]
+        A3[Agent]
+    end
+
+    subgraph Together[Working Together]
+        AG[Agency]
+    end
+
+    subgraph Emerge[Emergence]
+        M[Mind]
+    end
+
+    A1 --> AG
+    A2 --> AG
+    A3 --> AG
+    AG --> M
+
+    style A1 fill:#e3f2fd
+    style A2 fill:#e3f2fd
+    style A3 fill:#e3f2fd
+    style AG fill:#fff3e0
+    style M fill:#e8f5e9
+```
+
+## Start Your Journey
+
+Choose your path:
+
+- **New to the book?** [Start with Chapter 1: Prologue](/chapters/01-prologue/overview/)
+- **Want to understand agents?** [Go to the Agents concept page](/concepts/agents/)
+- **Ready for a guided tour?** [Begin the Foundations path](/paths/foundations/)

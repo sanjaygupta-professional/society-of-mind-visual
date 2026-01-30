@@ -1,0 +1,46 @@
+/* Custom styles for Society of Mind Visual */
+
+:root {
+  --sl-color-accent-low: #1a365d;
+  --sl-color-accent: #3182ce;
+  --sl-color-accent-high: #63b3ed;
+  --sl-font-system-mono: 'JetBrains Mono', ui-monospace, monospace;
+}
+
+/* Mermaid diagram styling */
+.mermaid {
+  background: var(--sl-color-gray-7);
+  border-radius: 0.5rem;
+  padding: 1rem;
+  margin: 1.5rem 0;
+}
+
+/* Quote styling for Minsky quotes */
+blockquote {
+  border-left: 4px solid var(--sl-color-accent);
+  background: var(--sl-color-gray-7);
+  padding: 1rem 1.5rem;
+  margin: 1.5rem 0;
+  font-style: italic;
+}
+
+/* Key takeaways styling */
+.takeaways {
+  background: linear-gradient(135deg, var(--sl-color-accent-low), transparent);
+  border-radius: 0.5rem;
+  padding: 1rem;
+  margin: 1.5rem 0;
+}
+
+/* Learning path cards */
+.path-card {
+  border: 1px solid var(--sl-color-gray-5);
+  border-radius: 0.5rem;
+  padding: 1rem;
+  margin: 1rem 0;
+  transition: border-color 0.2s;
+}
+
+.path-card:hover {
+  border-color: var(--sl-color-accent);
+}
